@@ -1,0 +1,32 @@
+[Unit]
+Description=OP25 Liquidsoap relay
+After=op25.service icecast2.service network-online.target
+Requires=op25.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=liquidsoap
+Group=liquidsoap
+SupplementaryGroups=radio-media
+
+ExecStart=/usr/bin/liquidsoap /etc/op25/liquidsoap.liq
+Restart=on-failure
+RestartSec=3
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectControlGroups=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+LockPersonality=true
+ReadOnlyPaths=/etc/op25 /opt/op25
+ReadWritePaths=/var/lib/op25 /var/log/op25
+
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

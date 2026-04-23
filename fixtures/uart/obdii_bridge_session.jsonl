@@ -1,0 +1,14 @@
+{"source":"vehicle","type":"adapter_status","adapter_status":"booting","peer_name":"OBDII","transport":"bluetooth"}
+{"source":"vehicle","type":"adapter_status","adapter_status":"searching","peer_name":"OBDII","transport":"bluetooth"}
+{"source":"vehicle","type":"adapter_status","adapter_status":"connected","peer_name":"OBDII","transport":"bluetooth"}
+{"source":"vehicle","type":"adapter_status","adapter_status":"configuring","peer_name":"OBDII","transport":"bluetooth"}
+{"source":"vehicle","type":"adapter_status","adapter_status":"online","peer_name":"OBDII","transport":"bluetooth"}
+{"source":"vehicle","type":"obd_request","pid":"0C","peer_name":"OBDII"}
+{"source":"vehicle","type":"obd_response","pid":"0C","peer_name":"OBDII","field":"engine_rpm","value":1726,"unit":"rpm","raw":"41 0C 1A F8"}
+{"source":"vehicle","type":"obd_request","pid":"0D","peer_name":"OBDII"}
+{"source":"vehicle","type":"obd_response","pid":"0D","peer_name":"OBDII","field":"speed_kph","value":40,"unit":"kph","raw":"41 0D 28"}
+{"source":"vehicle","type":"obd_request","pid":"05","peer_name":"OBDII"}
+{"source":"vehicle","type":"obd_response","pid":"05","peer_name":"OBDII","field":"coolant_temp_c","value":42,"unit":"c","raw":"41 05 52"}
+{"source":"vehicle","type":"obd_request","pid":"2F","peer_name":"OBDII"}
+{"source":"vehicle","type":"obd_response","pid":"2F","peer_name":"OBDII","field":"fuel_level_pct","value":20.0,"unit":"%","raw":"41 2F 33"}
+{"source":"vehicle","type":"bridge_heartbeat","adapter_status":"online","status":"ok","peer_name":"OBDII"}

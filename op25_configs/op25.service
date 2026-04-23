@@ -1,0 +1,15 @@
+[Unit]
+Description=OP25 SDR receiver
+After=network-online.target sound.target
+
+[Service]
+Type=simple
+User=op25
+Group=op25
+WorkingDirectory=/opt/op25/gr-op25_repeater/apps
+ExecStart=/usr/bin/env TERM=dumb /usr/bin/python3 /opt/op25/gr-op25_repeater/apps/rx.py --args rtl --gains lna:47 -S 960000 -q -2 -V -X -T /opt/op25/gr-op25_repeater/apps/trunk.tsv -l http:127.0.0.1:65532 -O plughw:Loopback,0,0 -w -u 23456
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

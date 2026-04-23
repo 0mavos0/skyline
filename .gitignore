@@ -1,0 +1,39 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Python tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+.build/
+build/
+dist/
+*.egg-info/
+
+# PlatformIO local build and cache state
+.platformio/
+
+# Local machine/tool state
+.codex/
+.config/
+.opam-liquidsoap/
+
+# Runtime output
+logs/
+*.log
+init_shell2_results
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,10 @@
+{
+  "delay": "0.2",
+  "icecastServerAddress": "192.168.2.139:65534",
+  "icecastMountpoint": "hcps.op25",
+  "icecastPass": "57h2oxygwhk79rcupwwmkdv",
+  "icecastMountExt": "",
+  "meta_format_idle": "[idle]",
+  "meta_format_tgid": "[%TGID%]",
+  "meta_format_tag":  "[%TGID%] %TAG%"
+}

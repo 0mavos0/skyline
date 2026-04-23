@@ -1,0 +1,10 @@
+# OP25 stdout fixture lines for Pi runtime parsing regression tests.
+# Derived from observed Pi-side patterns; append fresh captures as they are collected.
+# Each row is a JSON object with:
+#   line: raw stdout line
+#   expect: key/value subset expected in normalized output (optional)
+#   should_parse: explicit parser expectation (optional, defaults to true when expect is present)
+{"stream":"stdout","line":"{\"event_type\":\"call_start\",\"talkgroup\":\"Fire Dispatch\",\"system\":\"County P25\",\"frequency\":853.1125,\"source\":\"12345\"}","expect":{"event_type":"call_start","talkgroup":"Fire Dispatch","source":"12345","active":true}}
+{"stream":"stdout","line":"CALL START tg=2201 freq=853.1125 src=4512 sys=County-P25","expect":{"event_type":"call_start","talkgroup":"2201","source":"4512","active":true}}
+{"stream":"stdout","line":"talkgroup=County Admin freq=852.7625 source=8801 sys=County-P25","expect":{"event_type":"talkgroup_update","talkgroup":"County Admin","source":"8801","active":true}}
+{"stream":"stdout","line":"gr::log :info: Using Volk machine: neon","should_parse":false}

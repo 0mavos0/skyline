@@ -1,0 +1,4 @@
+display:
+  websocket_host: "0.0.0.0"
+  websocket_port: 8765
+  broadcast_hz: 2

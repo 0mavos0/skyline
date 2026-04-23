@@ -1,0 +1,30 @@
+[Unit]
+Description=OP25 local audio fallback
+After=op25.service sound.target
+Requires=op25.service
+
+[Service]
+Type=simple
+User=op25
+Group=radio-media
+
+# This assumes OP25 audio is made available in a way that can be piped to aplay.
+# Replace with your known-good local playback command if different.
+ExecStart=/bin/sh -c 'cat /var/lib/op25/fifo/op25-stream.fifo | /usr/bin/aplay -f S16_LE -r 8000 -c 1'
+Restart=on-failure
+RestartSec=2
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadOnlyPaths=/etc/op25 /opt/op25
+ReadWritePaths=/var/lib/op25 /var/log/op25
+DevicePolicy=closed
+DeviceAllow=/dev/snd rw
+
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

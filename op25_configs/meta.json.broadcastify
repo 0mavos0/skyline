@@ -1,0 +1,9 @@
+{
+    "icecastPass": "bg2j6sp4",
+    "icecastMountpoint": "5j36174h9vxt",
+    "icecastServerAddress": "audio3.broadcastify.com:80",
+    "delay": "0.2", "icecastMountExt": ".m3u",
+    "meta_format_idle": "[idle]",
+    "meta_format_tgid": "[%TGID%]",
+    "meta_format_tag":  "[%TGID%] %TAG%"
+}

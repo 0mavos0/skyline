@@ -1,0 +1,2 @@
+"sysname"	"control_channel_list"	"offset"	"nac"	"modulation"	"tgid_tags_file"	"whitelist"	"blacklist"	"center_frequency"
+"P25 SYSTEM"	"774.78125"	"0"	"0x4c0"	"cqpsk"	"humboldt.tsv"	""	""	""

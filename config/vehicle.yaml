@@ -1,0 +1,8 @@
+vehicle:
+  name: "1999 Dodge Ram 5.9L V8"
+  speed_correction:
+    enabled: false
+    factor: 1.0
+  display_units:
+    speed: "mph"
+    coolant: "f"

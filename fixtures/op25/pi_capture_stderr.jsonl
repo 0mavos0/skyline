@@ -1,0 +1,6 @@
+# OP25 stderr fixture lines for Pi runtime parsing regression tests.
+# Derived from observed Pi-side patterns; append fresh captures as they are collected.
+{"stream":"stderr","line":"EMERGENCY talkgroup: Law Tac 3 source=9911","expect":{"event_type":"emergency_flag","talkgroup":"Law Tac 3","source":"9911","active":true}}
+{"stream":"stderr","line":"CALL END talkgroup=2201","expect":{"event_type":"call_end","talkgroup":"2201","active":false}}
+{"stream":"stderr","line":"channel=853.1125 source=4512 sys=County-P25","expect":{"event_type":"channel_update","channel":"853.1125","source":"4512","active":true}}
+{"stream":"stderr","line":"AttributeError: 'NoneType' object has no attribute 'get_gain_names'","should_parse":false}

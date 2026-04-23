@@ -1,0 +1,5 @@
+radio:
+  backend: "op25"
+  enabled: false
+  metadata_source: "stub"
+  audio_output: "default"

@@ -1,0 +1,18 @@
+#!/usr/bin/liquidsoap
+
+# Example liquidsoap streaming from op25 to icecast
+# (c) 2019-2021 gnorbury@bondcar.com, wllmbecks@gmail.com
+#
+
+set("log.stdout", true)
+set("log.file", false)
+set("log.level", 3)
+
+# Make the native sample rate compatible with op25
+set("frame.audio.samplerate", 8000)
+
+input = mksafe(input.external(buffer=0.20, channels=2, samplerate=8000, restart_on_error=false, "./audio.py -x 1.5 -s"))
+input = mean(input)
+
+output.icecast(%mp3(bitrate=16, samplerate=22050, stereo=false), description="op25", genre="Public Safety", url="", fallible=false, icy_metadata="true", host="audio1.broadcastify.com", port=80, mount="c85wtvf3p70h", password="sj4n8k32", input)
+#output.icecast(%mp3(bitrate=16, samplerate=22050, stereo=false), description="op25", genre="Public Safety", url="192.168.1.250", fallible=false, icy_metadata="false", host="server.local", port=65533, mount="hcps.op25", password="redJADEfender", input)

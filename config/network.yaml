@@ -1,0 +1,4 @@
+network:
+  ap_mode: false
+  ssid: "SkylineNode"
+  passphrase: "change-me"

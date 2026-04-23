@@ -1,0 +1,6 @@
+{"source":"vehicle","type":"adapter_status","adapter_status":"online","peer_name":"OBDII","transport":"bluetooth"}
+{"source":"vehicle","type":"obd_response","pid":"0C","value":1726,"unit":"rpm"}
+{"source":"vehicle","type":"obd_response","pid":"0D","value":40,"unit":"kph"}
+{"source":"vehicle","type":"obd_response","pid":"05","value":42,"unit":"c"}
+{"source":"vehicle","type":"obd_response","pid":"2F","value":20.0,"unit":"%"}
+{"source":"vehicle","type":"bridge_heartbeat","adapter_status":"online","status":"ok","peer_name":"OBDII"}
